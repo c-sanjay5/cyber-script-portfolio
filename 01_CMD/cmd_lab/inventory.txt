@@ -1,0 +1,14 @@
+ Volume in drive C is Windows
+ Volume Serial Number is 1C9E-0F09
+
+ Directory of C:\Users\student\Desktop\GitHub\01_CMD\cmd_lab
+
+09/22/2026  08:26 PM    <DIR>          .
+09/22/2026  08:20 PM    <DIR>          ..
+09/22/2026  08:26 PM    <DIR>          archive
+09/22/2026  08:26 PM    <DIR>          backup
+09/22/2026  08:20 PM    <DIR>          cmd_lab
+09/22/2026  08:26 PM                 0 inventory.txt
+09/22/2026  08:26 PM                27 notes.txt
+               2 File(s)             27 bytes
+               5 Dir(s)  11,286,077,440 bytes free

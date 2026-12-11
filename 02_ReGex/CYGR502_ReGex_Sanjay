@@ -66,3 +66,37 @@ echo Regex lab commands completed!
 
 REM Pause to review the results
 pause
+
+
+
+REM Powershell:
+
+REM go to the folder
+REM Set-Location $env:USERPROFILE\Desktop\regex
+REM # Step 6 — Anchors (^ and $), animals.txt
+REM Select-String -Pattern '^cat' animals.txt
+REM Select-String -Pattern 'dog$' animals.txt
+REM # Step 7 — Character classes, codes.txt
+REM Select-String -Pattern '[0-9]' codes.txt
+REM Select-String -Pattern '^[abcd]' codes.txt
+REM Select-String -Pattern '000$' codes.txt
+REM # Step 8 — Grouping & alternation, jokes.txt
+REM Select-String -Pattern '(dog|cat)' jokes.txt
+REM Select-String -Pattern '(ha)+' jokes.txt
+REM Select-String -Pattern 'ing$' jokes.txt
+
+REM Bash:
+
+REM go to the folder
+REM cd ~/Desktop/regex
+REM # Step 6 — Anchors (^ and $), animals.txt
+REM grep -E '^cat' animals.txt
+REM grep -E 'dog$' animals.txt
+REM # Step 7 — Character classes, codes.txt
+REM grep -E '[0-9]' codes.txt
+REM grep -E '^[abcd]' codes.txt
+REM grep -E '000$' codes.txt
+REM # Step 8s — Grouping & alternation, jokes.txt
+REM grep -E '(dog|cat)' jokes.txt
+REM grep -E '(ha)+' jokes.txt
+grep -E 'ing$' jokes.txt

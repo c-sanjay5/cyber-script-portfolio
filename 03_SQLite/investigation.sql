@@ -66,3 +66,10 @@ WHERE username IN (
     HAVING COUNT(*) > 1
 )
 ORDER BY username, login_time;
+
+/* This query identifies usernames with both successful and failed login attempts */
+SELECT username
+FROM login_events
+WHERE result IN ('Failed', 'Success')
+GROUP BY username
+HAVING COUNT(DISTINCT result) = 2;

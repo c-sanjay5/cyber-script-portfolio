@@ -1,1 +1,3 @@
 Notes and scripts for CMD Labs.
+
+In this lab, I learned how to navigate directories and use CMD commands to manage files and folders. I practiced using help commands to understand command functions, creating and viewing text files, copying and moving files between directories, renaming files, and searching for specific text within a file. I also learned how to delete temporary files and empty directories, generate directory inventories, and use commands such as `>` and `>>` to overwrite or append information to text files. Overall, this lab helped me become more comfortable using the Windows Command Prompt to perform basic file management tasks.

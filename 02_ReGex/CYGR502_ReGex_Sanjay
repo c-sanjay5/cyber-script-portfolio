@@ -1,23 +1,68 @@
+@echo off
+
 cd C:\Users\student\Desktop
 mkdir ReGex
+
+REM Move the three text files from Downloads to the ReGex folder
 move "C:\Users\student\Downloads\animals.txt" C:\Users\student\Desktop\ReGex
 move "C:\Users\student\Downloads\codes.txt" C:\Users\student\Desktop\ReGex
 move "C:\Users\student\Downloads\jokes.txt" C:\Users\student\Desktop\ReGex
+
+REM Check that all three files are inside the ReGex folder
 dir C:\Users\student\Desktop\ReGex
+
+REM Display the contents of each text file
 type C:\Users\student\Desktop\ReGex\animals.txt
 type C:\Users\student\Desktop\ReGex\codes.txt
 type C:\Users\student\Desktop\ReGex\jokes.txt
+
+REM Navigate into the ReGex folder
 cd C:\Users\student\Desktop\ReGex
+
+REM STEP 6 - ANCHORS
+
+REM Find lines that start with cat
 findstr /r "^cat" animals.txt
+
+REM Find lines that end with dog
 findstr /r "dog$" animals.txt
+
+REM Find lines that end with cat
 findstr /r "cat$" animals.txt
+
+REM Find lines that start with dog
 findstr /r "^dog" animals.txt
+
+REM Find only the word cat
 findstr /r "^cat$" animals.txt
+
+REM STEP 7 - CHARACTER CLASSES
+
+REM Find lines containing any digit
 findstr /r "[0-9]" codes.txt
+
+REM Find lines that start with a, b, c, or d
 findstr /r "^[abcd]" codes.txt
+
+REM Find lines that end with 000
 findstr /r "000$" codes.txt
-findstr /r "[000-999]$" codes.txt
-findstr /r "\<dog\> \<cat\>" jokes.txt
-REM findstr /r "\(ha\)+" jokes.txt does not work
-REM findstr does not allow the repetition 
-findstr /r "\<ha\> \<haha\> \<hahaha\> \<hahahaha\>
+
+REM Find lines with exactly three digits at the end
+findstr /r "[0-9][0-9][0-9]$" codes.txt
+
+REM STEP 8 - GROUPING AND ALTERNATION
+
+REM Find lines containing either dog or cat
+findstr /r "\(dog\|cat\)" jokes.txt
+
+REM Find lines with ha repeated one or more times
+findstr /r "\(ha\)+" jokes.txt
+
+REM Find lines that end with ing
+findstr /r "ing$" jokes.txt
+
+REM Display completion message
+echo Regex lab commands completed!
+
+REM Pause to review the results
+pause

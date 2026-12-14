@@ -1,1 +1,3 @@
+This lab helped me become more comfortable working in a CLI environment rather than relying entirely on the GUI. I learned that CMD can perform many file management tasks efficiently through individual commands and scripts. I also gained experience troubleshooting unfamiliar instructions by researching command functions and verifying information through documentation.
 
+I also learned that even though the GUI felt more comfortable to use while doing this lab, using the CLI will be more beneficial due to its efficiency as I progress through this program and into my future career as a cybersecurity professional.

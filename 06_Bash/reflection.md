@@ -1,1 +1,5 @@
+In this lab, I ran a Bash script in Kali Linux and compared its behavior with the same script running in a Windows-based environment through VS Code. This allowed me to observe how identical commands can produce different results depending on the operating system and shell environment. I learned that differences in kernels, file paths, permissions, line endings, and available log sources can all affect how a script executes and what information it returns.
 
+One of my main takeaways was the importance of verifying the active environment and understanding the underlying data sources before interpreting command output. For example, a command returning no results does not necessarily indicate that the command or script is incorrect. The expected information may simply be unavailable in that environment.
+
+Overall, this lab helped me better understand the differences between Linux and Windows environments and reinforced the importance of considering those differences when writing, running, and troubleshooting scripts.

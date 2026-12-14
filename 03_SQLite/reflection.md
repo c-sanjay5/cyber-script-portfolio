@@ -1,1 +1,5 @@
+Through these labs, I learned how regular expressions and SQL can be used to identify patterns and investigate information within text files and databases.
 
+For the SQLite portion, I worked with a database as part of an investigation into a potentially compromised student account. I created a working copy of the provided database so that I could conduct my analysis without modifying the original. I practiced writing SQL queries to filter and organize login records, including identifying accounts with failed login attempts and sorting results by username, login time, source IP address, and device name. By combining filtering and sorting, I was able to examine login activity chronologically and isolate an account that warranted further investigation.
+
+Overall, these labs helped me understand how different tools can be used to search through information, identify patterns, and narrow down potential security concerns. I also learned that organizing data in a meaningful way is an important part of cybersecurity investigations because it makes suspicious activity easier to recognize and investigate further.

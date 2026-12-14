@@ -1,3 +1,5 @@
-This lab helped me become more comfortable working in a CLI environment rather than relying entirely on the GUI. I learned that CMD can perform many file management tasks efficiently through individual commands and scripts. I also gained experience troubleshooting unfamiliar instructions by researching command functions and verifying information through documentation.
+This lab helped me become more comfortable interacting with a computer through commands rather than relying entirely on its graphical interface. Before this lab, I was more accustomed to navigating folders and managing files manually. I now have a better understanding of how these same tasks can be accomplished through the command line.
 
-I also learned that even though the GUI felt more comfortable to use while doing this lab, using the CLI will be more beneficial due to its efficiency as I progress through this program and into my future career as a cybersecurity professional.
+One of my main takeaways was that small differences in commands can have important effects. For example, understanding the difference between > and >> is important because one replaces existing file contents while the other preserves them and adds new information. I also learned the value of using built-in help resources when I encounter unfamiliar commands.
+
+Overall, this lab gave me a foundation for working in command-line environments. I can see how these skills will be useful in cybersecurity, particularly when managing files, navigating systems, and automating routine tasks.

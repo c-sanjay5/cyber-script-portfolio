@@ -1,8 +1,5 @@
-Notes and scripts for Python Labs.
+In this lab, I used Python to extract login information from a security log, identify accounts that met a specified threshold of failed login attempts, and store the results in a SQLite database for further analysis.
 
-This lab allows for the extraction of login information, filters accounts based on a # of failed attempt threshold, and saves the results in a SQL database for later use. It combined Python with RegEx and SQL. RegEx allowed for filtering the data to match an expected pattern, and SQL allowed for the data to be structured in a table so that they could be filtered based on the data values and/or alert status. 
+This lab combined Python with regular expressions and SQL. Regular expressions were used to identify and extract information that matched an expected pattern, while Python handled the processing and classification of records. SQLite allowed the extracted information to be organized into a structured table that could later be queried and filtered based on values such as username, failed login attempts, and alert status.
 
-My personal takeaway from this lab is that indentation is important in Python to match the if-else statements, and that loops can be very helpful in tallying data. I also learned that one can include if-else statement can be used within other if-else statements, though it is important to know exactly what you are doing to avoid confusion.
-
-ChatGPT was used to explain any errors in code that were highlighted by ErrorLens in VS Code and to clarify similar built-in Python codes and when it is appropriate to use one or the other. All other codes and comments came from my personal notes, as well as the 
-reflection which was done on my own. 
+ChatGPT was used to explain errors highlighted by ErrorLens in VS Code and clarify similarities between built-in Python functions and when it is appropriate to use one over another. All other code and comments were based on my personal notes. The reflection was completed independently.

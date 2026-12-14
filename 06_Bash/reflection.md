@@ -1,4 +1,4 @@
-This lab helped me recognize that understanding a command's syntax is only part of knowing how to use it. The environment in which a script runs can also affect its behavior and output.
+This lab helped me recognize that understanding a command's syntax is only part of knowing how to use it. The environment in which a script runs can also affect its behavior and output. (hardware > kernel > shell > applications > utilities)
 
 Comparing Kali Linux with Windows VS Code reinforced the importance of understanding the operating system and shell being used. I learned that I cannot automatically assume that a command will have access to the same information or produce the same output across different environments.
 

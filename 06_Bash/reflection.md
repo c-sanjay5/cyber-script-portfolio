@@ -1,5 +1,7 @@
-In this lab, I ran a Bash script in Kali Linux and compared its behavior with the same script running in a Windows-based environment through VS Code. This allowed me to observe how identical commands can produce different results depending on the operating system and shell environment. I learned that differences in kernels, file paths, permissions, line endings, and available log sources can all affect how a script executes and what information it returns.
+This lab helped me recognize that understanding a command's syntax is only part of knowing how to use it. The environment in which a script runs can also affect its behavior and output.
 
-One of my main takeaways was the importance of verifying the active environment and understanding the underlying data sources before interpreting command output. For example, a command returning no results does not necessarily indicate that the command or script is incorrect. The expected information may simply be unavailable in that environment.
+Comparing Kali Linux with Windows VS Code reinforced the importance of understanding the operating system and shell being used. I learned that I cannot automatically assume that a command will have access to the same information or produce the same output across different environments.
 
-Overall, this lab helped me better understand the differences between Linux and Windows environments and reinforced the importance of considering those differences when writing, running, and troubleshooting scripts.
+Another important takeaway was learning not to assume that a command has failed simply because it returned no results. The expected information may not be available in that environment, or the command may be searching a location that does not contain the relevant data.
+
+Overall, this lab expanded my understanding of Linux and Bash and helped me become more aware of the differences between operating systems. It also reinforced the importance of checking my environment and verifying the information I am working with before drawing conclusions from command output.
